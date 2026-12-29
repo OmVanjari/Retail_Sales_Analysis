@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retail Sales Analysis
 
 A portfolio project analyzing 3,000 synthetic retail transactions using Python, SQL, Excel, and Power BI. The analysis covers revenue, order volume, product performance, regional performance, and customer activity.
@@ -135,3 +136,7 @@ See [powerbi/dashboard_build_guide.md](powerbi/dashboard_build_guide.md) for the
 ## Limitations
 
 The dataset does not include cost, profit, returns, or verified customer demographics. Therefore, profitability and causal customer conclusions cannot be supported by this analysis.
+=======
+# Retail_Sales_Analysis
+A portfolio project analyzing 3,000 synthetic retail transactions using Python, SQL, Excel, and Power BI. The analysis covers revenue, order volume, product performance, regional performance, and customer activity.
+>>>>>>> 24d78bb46029759a67c114a2e12970ce915967e8
